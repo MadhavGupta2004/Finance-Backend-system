@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+
+# SQLite — do not commit local databases
+*.db
+*.db-journal
+finance.db
+
+# Python (if any tooling left over)
+.venv/
+__pycache__/
+*.pyc
